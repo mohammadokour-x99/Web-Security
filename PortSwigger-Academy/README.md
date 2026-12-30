@@ -20,7 +20,7 @@ My notes, lab walkthroughs, and learning progress from PortSwigger Web Security 
 - [x] [XXE](https://github.com/mohammadokour-x99/PortSwigger-Academy-XXE-Injection)
 - [x] [WebSockets](https://github.com/mohammadokour-x99/PortSwigger-Academy-WEBSOCKET)
 - [x] [Server-Side Template Injection (SSTI)](./Server-Side-Template-Injection)
-- [x] [JSON Web Token Attacks (JWT)](./JSON%20web%20tokens)
+- [x] [JSON Web Token Attacks (JWT)](https://github.com/mohammadokour-x99/Web-Security/tree/main/PortSwigger-Academy/JSON%20web%20tokens%20)
 ### In Progress
 
 
