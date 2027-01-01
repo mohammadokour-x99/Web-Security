@@ -49,7 +49,7 @@ Completed the TCM Practical Bug Bounty course, focusing on practical web applica
 - SQL Injection
 - Cross-Site Scripting (XSS)
 
-→ [TCM Practical Bug Bounty Notes](./BugBounty%20Course.md)
+→ [TCM Practical Bug Bounty Notes](./TCM-BugBounty-Course)
 
 ---
 
