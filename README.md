@@ -26,10 +26,33 @@ My main hands-on web security learning path.
 - Business Logic Vulnerabilities
 - XXE
 - Server-Side Template Injection (SSTI)
-- JSON Web Token (JWT)
+- JSON Web Tokens (JWT)
+
+---
+
+## TCM Practical Bug Bounty
+
+Completed the TCM Practical Bug Bounty course, focusing on practical web application security testing and bug hunting.
+
+### Topics Covered
+
+- Reconnaissance and Web Technology Fingerprinting
+- Directory Enumeration and Brute Forcing
+- Subdomain Enumeration
+- Live Domain Discovery
+- Website Screenshots with GoWitness
+- Burp Suite and Extensions
+- Authentication Attacks
+- Authorization Attacks and IDOR
+- API Security Testing and BFLA
+- Path Traversal, LFI and RFI
+- SQL Injection
+- Cross-Site Scripting (XSS)
+
+→ [TCM Practical Bug Bounty Notes](./BugBounty%20Course.md)
 
 ---
 
 ## Future
 
-This repository will also contain other web security learning material, projects, and research as I continue learning.
+This repository will continue to contain web security learning material, practical projects, bug bounty research, and writeups as I continue developing my web application security skills.
